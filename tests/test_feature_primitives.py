@@ -1,18 +1,14 @@
 """Synthetic invariants for the packaged historical feature implementations."""
-from pathlib import Path
-import sys
 import unittest
 
 import numpy as np
 
-ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / 'experiments' / '03_실습코드'))
-
-from hand_local_features import transform
-from normalize_mediapipe177_pilot import normalize
-from resample_xy30_pilot import select_frames
-from train_aihub_knn import predict, metrics
-from record_webcam_clip import recording_fps
+import support  # noqa: F401  experiments 폴더를 import 경로에 넣습니다.
+from ksl.features.hand_local import transform
+from ksl.features.normalize import normalize
+from ksl.features.resample import select_frames
+from ksl.models.knn import metrics, predict
+from ksl.recording.clips import recording_fps
 
 
 class FeatureInvariants(unittest.TestCase):
