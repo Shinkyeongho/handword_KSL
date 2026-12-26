@@ -57,5 +57,12 @@
     "automatic_tests": {"inserted": 74, "found": 74, "missed_before_tests_were_added": 18},
     "before_after_comparison": {"inserted": 12, "found": 12, "missed_before_inputs_were_added": 1}
   },
-  "not_checked": ["실제 촬영 영상과 팀의 학습 데이터", "팀 AWS 서버, SSH 터널, PrivateLink", "Windows 실행", "처리 속도", "앱 소스"]
+  "fixes": [
+    {"problem": "폴더를 옮기기 전에 저장한 경로를 명령 4개가 읽지 못함", "reproduced_on": "98de988",
+     "tests_failing_before_fix": 5, "rebuilt_v2_dataset": "경로가 바뀌지 않은 자료로 만든 배열과 같음"},
+    {"problem": "SQLite 작업 서버를 두 번 켜면 처리 중인 작업이 잠시 실패로 보임", "reproduced_on": "98de988",
+     "tests_failing_before_fix": 1}
+  ],
+  "comparison_after_fixes": {"practice_steps": 237, "server_steps": 174, "different_steps": 0},
+  "not_checked": ["실제 촬영 영상과 팀의 학습 데이터", "팀 AWS 서버, SSH 터널, PrivateLink", "Windows에서 카메라·화면·Kafka·Spark 실행", "처리 속도", "앱 소스"]
 }

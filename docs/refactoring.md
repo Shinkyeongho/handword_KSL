@@ -2,7 +2,7 @@
 
 수어 칠판 팀 프로젝트(`98de988`)의 Python 코드를 신경호가 다시 정리한 기록입니다. 팀 프로젝트에서 신경호는 데이터·파이프라인 개발과 DB를 맡았고, 이종연은 메인 서버, 김형준은 iOS·Android 앱을 맡았습니다. 이 정리는 `experiments/`의 실습 코드와 `tools/`의 점검 도구를 다룹니다. 앱 소스(`mobile/`)와 서버 배포 보고(`server/`)는 바꾸지 않았습니다.
 
-계산식, 화면 안내문, 명령 이름과 인자, 저장 형식은 그대로 두고 구조만 바꿨습니다. 코드 작성과 시험 실행에는 Claude를 사용했습니다.
+먼저 계산식, 화면 안내문, 명령 이름과 인자, 저장 형식은 그대로 두고 구조만 바꿨습니다. 그 뒤 원래 코드에서 찾은 [문제 2가지](#고친-문제)를 따로 고쳤습니다. 코드 작성과 시험 실행에는 Claude를 사용했습니다.
 
 | 영역 | 항목 | 이전 (`98de988`) | 이후 |
 | --- | --- | --- | --- |
@@ -12,9 +12,9 @@
 | | 40줄이 넘는 함수 | 96개 | 없음 |
 | | 120자가 넘는 줄 | 446줄 | 없음 |
 | | 파일 | 102개 | 200개 |
-| | 줄 수 | 13,282줄 | 13,268줄 |
+| | 줄 수 | 13,282줄 | 13,274줄 |
 | `tools/` | 파일과 줄 수 | 3개, 299줄 | 18개, 561줄 |
-| `tests/` | 자동 시험 | 18개 | 187개 |
+| `tests/` | 자동 시험 | 18개 | 193개 |
 
 ## 정리한 기준
 
@@ -113,8 +113,8 @@ experiments/
 
 코드를 올릴 때마다 [GitHub Actions](../.github/workflows/tests.yml)가 두 가지를 확인합니다.
 
-- **계산과 규칙**: 정규화, 손 배정, kNN, 요청 검사, 명령 도움말이 정리하기 전 코드로 [기록해 둔 결과](../tests/golden)와 같은지, 문서 링크와 원본 해시가 맞는지
-- **서비스 연결**: 저장소의 Kafka 구성과 MongoDB, Spark를 실제로 켜고, 이벤트가 한 번씩만 저장·집계되는지
+- **계산과 규칙** (Linux, Windows): 정규화, 손 배정, kNN, 요청 검사, 명령 도움말이 정리하기 전 코드로 [기록해 둔 결과](../tests/golden)와 같은지, 문서 링크와 원본 해시가 맞는지
+- **서비스 연결** (Linux): 저장소의 Kafka 구성과 MongoDB, Spark를 실제로 켜고, 이벤트가 한 번씩만 저장·집계되는지
 
 ```bash
 python -m pip install -r requirements-verification.txt
@@ -128,11 +128,23 @@ Spark, OpenCV, FastAPI가 필요한 시험은 설치되어 있을 때만 실행�
 
 기록해 둔 결과는 [make_golden.py](../evidence/refactoring-20261227/tools/make_golden.py)로 git에 남은 원래 코드에서 다시 만들 수 있습니다.
 
+## 고친 문제
+
+구조를 정리하면서 원래 코드에도 있던 문제 2가지를 찾았습니다. 원래 코드에서 먼저 재현하고, 구조 정리와 섞이지 않게 커밋을 나눠 고쳤습니다. 시험은 고치기 전 코드에서 실패하고 고친 뒤 통과합니다.
+
+| 문제 | 원인 | 고친 방법 | 시험 |
+| --- | --- | --- | --- |
+| 데이터 폴더를 `04_데이터`로 옮기기 전에 만든 자료를 명령 4개(`prepare_assignment_v2_baseline`, `track_hands_pilot`, `review_model_input`, `review_new_prediction`)가 읽지 못함 | 기록에 적힌 옛 경로를 그대로 열었음 | 다른 명령이 쓰던 [`resolve_saved_path`](../experiments/ksl/common/folders.py)로 지금 위치를 찾음 | [`test_moved_folders.py`](../tests/test_moved_folders.py) |
+| SQLite 작업 서버를 같은 포트로 한 번 더 켜면, 먼저 켠 서버가 처리 중인 작업이 끝날 때까지 `SERVER_RESTARTED` 실패로 보임 | 포트를 확보하기 전에 저장소를 열어, 끝나지 않은 작업을 실패로 바꿨음 | [`serve_job_api.py`](../experiments/02_파이프라인/job_api_v0.1_20261106/serve_job_api.py)도 MongoDB 서버처럼 포트를 먼저 확보. Windows에서는 [`JobServer`](../experiments/ksl/serving/job_server.py)가 포트를 함께 쓰지 못하게 함 | [`test_job_service.py`](../tests/test_job_service.py)의 `SecondServer` |
+
+- 옛 경로가 적힌 가상 자료로 다시 만든 v2 학습 배열은, 경로가 바뀌지 않은 자료로 만든 배열과 같습니다.
+- 고친 뒤 실습 명령 237단계와 작업 API·MongoDB·Kafka 서버 명령 174단계를 원래 코드와 다시 비교했고, 새로 만든 자료를 쓰는 기존 단계의 결과는 모두 같습니다.
+
 ## 확인하지 못한 것
 
 - 실제 촬영 영상과 팀의 학습 데이터로는 실행하지 않았습니다. 원본이 저장소에 없습니다.
 - 팀의 AWS 서버, SSH 터널, PrivateLink에는 접속하지 않았습니다. 터널 명령은 시험용 MongoDB로만 확인했습니다.
-- Windows에서는 실행하지 않았습니다. 확인한 환경은 Linux와 Python 3.12이고, 계산과 규칙 시험은 Python 3.13에서도 실행했습니다.
+- Windows에서는 자동 시험의 계산과 규칙 부분만 실행했습니다. 카메라, OpenCV 창, Kafka, Spark를 쓰는 명령은 Linux에서 확인했습니다. Python은 3.12이고, 계산과 규칙 시험은 3.13에서도 실행했습니다.
 - 처리 속도는 비교하지 않았습니다.
 
 ## 그대로 둔 것
