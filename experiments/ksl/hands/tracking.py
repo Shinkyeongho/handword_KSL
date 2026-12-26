@@ -35,7 +35,7 @@ def run_pilot(raw_path):
     saved = read_json(raw_path)
     if saved.get('schema_version') != RAW_HANDS_SCHEMA:
         raise ValueError('진단 파일 형식을 확인하세요.')
-    rows = assign(saved['frames'], _aspect(saved['source_video']), 'v1')
+    rows = assign(saved['frames'], _aspect(resolve_saved_path(saved['source_video'])), 'v1')
     PILOT_FOLDER.mkdir(parents=True, exist_ok=True)
     path = PILOT_FOLDER / f'{raw_path.stem}_{stamp()}.json'
     write_json(path, {

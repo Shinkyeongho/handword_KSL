@@ -6,7 +6,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from ksl.common.files import read_json, sha256_file
-from ksl.common.folders import KSL_DATA, latest
+from ksl.common.folders import KSL_DATA, latest, resolve_saved_path
 from ksl.review.hands import review_raw_hands
 
 
@@ -19,7 +19,7 @@ def main():
         (KSL_DATA / 'new_video_predictions').glob('*/prediction.json'), '저장된 새 영상 예측 결과가 없습니다.')
     report = read_json(path)
     saved = read_json(path.parent / 'raw_hands.json')
-    video = Path(report['video'])
+    video = resolve_saved_path(report['video'])
     if saved['video_sha256'] != report['video_sha256'] or sha256_file(video) != report['video_sha256']:
         raise ValueError('예측 시점의 영상과 현재 영상이 다릅니다.')
     if len(saved['frames']) != saved['summary']['frame_count']:

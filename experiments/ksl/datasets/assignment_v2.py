@@ -20,8 +20,8 @@ PROGRESS_SAMPLES = 20
 
 
 def read_checked(path, expected):
-    """기록해 둔 해시와 같은 파일만 받아들입니다."""
-    path = Path(path)
+    """기록해 둔 해시와 같은 파일만 받아들입니다. 폴더를 옮기기 전 경로면 지금 위치에서 읽습니다."""
+    path = resolve_saved_path(path)
     if sha256_file(path) != expected:
         raise ValueError(f'입력 파일 해시 불일치: {path}')
     return path
@@ -36,11 +36,11 @@ class StoredStages:
         self.combined, meta = self._previous(normalized, 'source_coordinates')
         self.width, self.height = meta['video_width'], meta['video_height']
         combined_meta = read_json(self.combined.with_suffix('.json'))
-        inputs = combined_meta['inputs_sha256']
-        raw_paths = [path for path in map(resolve_saved_path, inputs) if 'raw_hand_diagnostics' in path.parts]
-        if len(raw_paths) != 1:
+        inputs = [(path, expected) for path, expected in combined_meta['inputs_sha256'].items()
+                  if 'raw_hand_diagnostics' in Path(path).parts]
+        if len(inputs) != 1:
             raise ValueError('원시 손 검출 파일을 특정할 수 없습니다.')
-        self.raw_path = read_checked(raw_paths[0], inputs[str(raw_paths[0])])
+        self.raw_path = read_checked(*inputs[0])
         self.raw = read_json(self.raw_path)
         if self.raw['video_sha256'] != combined_meta['video_sha256']:
             raise ValueError('손·상체의 원본 영상이 다릅니다.')

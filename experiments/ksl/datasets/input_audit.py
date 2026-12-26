@@ -114,7 +114,7 @@ def audit(dataset, sequence):
 
 def review_input(result):
     """원본 좌표와 되돌린 좌표를 같은 프레임 위에 나란히 보여 줍니다."""
-    with opened(result.meta['source_video'], '원본 영상을 열 수 없습니다.') as capture:
+    with opened(resolve_saved_path(result.meta['source_video']), '원본 영상을 열 수 없습니다.') as capture:
         fps = video_info(capture).fps
         if abs(fps - float(result.meta['fps_from_preflight'])) > 1e-4:
             raise ValueError('현재 영상 FPS가 사전 검사와 다릅니다.')

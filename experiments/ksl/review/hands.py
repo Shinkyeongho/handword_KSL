@@ -1,4 +1,5 @@
 """원시 손 검출과 좌우 배정 결과를 영상 위에 보여 줍니다."""
+from ..common.folders import resolve_saved_path
 from ..vision.video import opened
 from .drawing import (LEFT_COLOR, RIGHT_COLOR, SIDE_COLORS, UNASSIGNED_COLOR, Header, draw_hand, fit, to_pixel,
                       write_text)
@@ -109,7 +110,7 @@ def review_raw_hands(video, saved, start):
 
 
 def review_assignments(saved, rows, start):
-    with opened(saved['source_video']) as capture:
+    with opened(resolve_saved_path(saved['source_video'])) as capture:
         if not 0 <= start - 1 < len(rows):
             raise ValueError('시작 프레임 범위를 확인하세요.')
         play(capture, AssignmentView(saved, rows), start - 1)
