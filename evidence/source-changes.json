@@ -1,0 +1,988 @@
+{
+  "date": "2026-12-27",
+  "inventory_commit": "76e3739c4610ee64512e040facdbc8845743bed0",
+  "kinds": {
+    "app-update": "앱 담당자가 2026-11-30에 최신 앱으로 맞춘 파일",
+    "command": "이름과 인자는 그대로 두고, 처리 내용을 experiments/ksl로 옮긴 명령 파일",
+    "library-copy": "다른 파일이 불러 쓰던 사본. experiments/ksl의 한 파일로 모으고 지움"
+  },
+  "files": [
+    {
+      "destination": "experiments/02_파이프라인/job_api_v0.1_20261106/check_job_service.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/job_api_v0.1_20261106/check_job_service.py",
+        "experiments/ksl/checks/job_service.py",
+        "experiments/ksl/checks/progress.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/job_api_v0.1_20261106/hand_local_features.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/features/hand_local.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/job_api_v0.1_20261106/predict_feature_json.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/predictions/feature_json.py",
+        "experiments/ksl/models/predictor.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/job_api_v0.1_20261106/serve_job_api.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/job_api_v0.1_20261106/serve_job_api.py",
+        "experiments/ksl/jobs/local_service.py",
+        "experiments/ksl/jobs/sqlite_store.py",
+        "experiments/ksl/models/predictor.py",
+        "experiments/ksl/serving/job_server.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/job_api_v0.1_20261106/test_job_api.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/job_api_v0.1_20261106/test_job_api.py",
+        "experiments/ksl/checks/job_api.py",
+        "experiments/ksl/models/predictor.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/job_api_v0.1_20261106/train_aihub_knn.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/models/knn.py",
+        "experiments/ksl/models/training.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/kafka_job_api_v0.1_20261106/hand_local_features.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/features/hand_local.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/kafka_job_api_v0.1_20261106/kafka_job_pipeline.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/kafka_job_api_v0.1_20261106/kafka_job_pipeline.py",
+        "experiments/ksl/common/mongo.py",
+        "experiments/ksl/common/names.py",
+        "experiments/ksl/jobs/events.py",
+        "experiments/ksl/jobs/pipelines.py",
+        "experiments/ksl/models/predictor.py",
+        "experiments/ksl/serving/job_server.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/kafka_job_api_v0.1_20261106/predict_feature_json.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/predictions/feature_json.py",
+        "experiments/ksl/models/predictor.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/kafka_job_api_v0.1_20261106/serve_job_api.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/serving/job_server.py",
+        "experiments/ksl/jobs/local_service.py",
+        "experiments/ksl/jobs/sqlite_store.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/kafka_job_api_v0.1_20261106/serve_mongo_job_api.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/serving/job_server.py",
+        "experiments/ksl/jobs/local_service.py",
+        "experiments/ksl/jobs/mongo_store.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/kafka_job_api_v0.1_20261106/test_job_api.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/checks/job_api.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/kafka_job_api_v0.1_20261106/test_kafka_job_api.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/kafka_job_api_v0.1_20261106/test_kafka_job_api.py",
+        "experiments/ksl/checks/kafka_jobs.py",
+        "experiments/ksl/common/names.py",
+        "experiments/ksl/jobs/pipelines.py",
+        "experiments/ksl/models/predictor.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/kafka_job_api_v0.1_20261106/train_aihub_knn.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/models/knn.py",
+        "experiments/ksl/models/training.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/mongo_job_api_v0.1_20261106/check_job_service.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/checks/job_service.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/mongo_job_api_v0.1_20261106/check_mongo_integration.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/mongo_job_api_v0.1_20261106/check_mongo_integration.py",
+        "experiments/ksl/checks/mongo_jobs.py",
+        "experiments/ksl/models/predictor.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/mongo_job_api_v0.1_20261106/hand_local_features.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/features/hand_local.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/mongo_job_api_v0.1_20261106/predict_feature_json.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/predictions/feature_json.py",
+        "experiments/ksl/models/predictor.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/mongo_job_api_v0.1_20261106/serve_job_api.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/serving/job_server.py",
+        "experiments/ksl/jobs/local_service.py",
+        "experiments/ksl/jobs/sqlite_store.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/mongo_job_api_v0.1_20261106/serve_mongo_job_api.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/mongo_job_api_v0.1_20261106/serve_mongo_job_api.py",
+        "experiments/ksl/common/mongo.py",
+        "experiments/ksl/common/names.py",
+        "experiments/ksl/jobs/local_service.py",
+        "experiments/ksl/jobs/mongo_store.py",
+        "experiments/ksl/models/predictor.py",
+        "experiments/ksl/serving/job_server.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/mongo_job_api_v0.1_20261106/test_job_api.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/checks/job_api.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/mongo_job_api_v0.1_20261106/test_mongo_job_api.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/mongo_job_api_v0.1_20261106/test_mongo_job_api.py",
+        "experiments/ksl/checks/mongo_jobs.py",
+        "experiments/ksl/jobs/mongo_store.py",
+        "experiments/ksl/models/predictor.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/mongo_job_api_v0.1_20261106/train_aihub_knn.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/models/knn.py",
+        "experiments/ksl/models/training.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/spark_stats_v0.1_20261106/spark_recognition_stats.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/spark_stats_v0.1_20261106/spark_recognition_stats.py",
+        "experiments/ksl/common/names.py",
+        "experiments/ksl/stats/event_rules.py",
+        "experiments/ksl/stats/stream.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/spark_stats_v0.1_20261106/test_spark_stats.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/spark_stats_v0.1_20261106/test_spark_stats.py",
+        "experiments/ksl/checks/job_stats.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_jobs_v0.1_20261109/kafka_job_pipeline.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/jobs/pipelines.py",
+        "experiments/ksl/jobs/outbox.py",
+        "experiments/ksl/jobs/worker.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_jobs_v0.1_20261109/probe_uploaded_video.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/uploads/probe.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_jobs_v0.1_20261109/serve_job_api.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/serving/job_server.py",
+        "experiments/ksl/jobs/local_service.py",
+        "experiments/ksl/jobs/sqlite_store.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_jobs_v0.1_20261109/serve_mongo_job_api.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/serving/job_server.py",
+        "experiments/ksl/jobs/local_service.py",
+        "experiments/ksl/jobs/mongo_store.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_jobs_v0.1_20261109/serve_video_upload.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/serving/upload_api.py",
+        "experiments/ksl/uploads/store.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_jobs_v0.1_20261109/test_video_jobs.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/video_jobs_v0.1_20261109/test_video_jobs.py",
+        "experiments/ksl/checks/video_jobs.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/common/names.py",
+        "experiments/ksl/jobs/pipelines.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_jobs_v0.1_20261109/test_video_upload.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/checks/video_upload.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_jobs_v0.1_20261109/video_job_pipeline.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/video_jobs_v0.1_20261109/video_job_pipeline.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/common/mongo.py",
+        "experiments/ksl/common/names.py",
+        "experiments/ksl/jobs/events.py",
+        "experiments/ksl/jobs/pipelines.py",
+        "experiments/ksl/jobs/video_predictor.py",
+        "experiments/ksl/serving/video_job_api.py",
+        "experiments/ksl/uploads/store.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_pipeline_v0.1_20261109/build_mediapipe177_pilot.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/features/model_input.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_pipeline_v0.1_20261109/hand_local_features.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/features/hand_local.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_pipeline_v0.1_20261109/normalize_mediapipe177_pilot.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/features/normalize.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_pipeline_v0.1_20261109/predict_feature_json.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/predictions/feature_json.py",
+        "experiments/ksl/models/predictor.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_pipeline_v0.1_20261109/predict_mediapipe_video.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/predictions/video.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_pipeline_v0.1_20261109/resample_xy30_pilot.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/features/resample.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_pipeline_v0.1_20261109/review_raw_hands.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/vision/raw_hands.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_pipeline_v0.1_20261109/run_video_pipeline.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/video_pipeline_v0.1_20261109/run_video_pipeline.py",
+        "experiments/ksl/checks/video_reference.py",
+        "experiments/ksl/common/files.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/predictions/pipeline.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_pipeline_v0.1_20261109/track_hands_pilot.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/hands/tracking.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_pipeline_v0.1_20261109/track_hands_v2_experiment.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/hands/assignment.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_pipeline_v0.1_20261109/train_aihub_knn.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/models/knn.py",
+        "experiments/ksl/models/training.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_pipeline_v0.1_20261109/video_feature_pipeline.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/predictions/pipeline.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_recovery_checks_v0.1_20261109/test_video_recovery.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/video_recovery_checks_v0.1_20261109/test_video_recovery.py",
+        "experiments/ksl/checks/recovery.py",
+        "experiments/ksl/checks/video_api.py",
+        "experiments/ksl/common/files.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/common/mongo.py",
+        "experiments/ksl/common/names.py",
+        "experiments/ksl/jobs/pipelines.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_reference_checks_v0.1_20261109/check_video_case.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/video_reference_checks_v0.1_20261109/check_video_case.py",
+        "experiments/ksl/checks/video_reference.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/jobs/video_predictor.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_spark_stats_v0.1_20261109/spark_video_stats.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/video_spark_stats_v0.1_20261109/spark_video_stats.py",
+        "experiments/ksl/common/names.py",
+        "experiments/ksl/stats/event_rules.py",
+        "experiments/ksl/stats/stream.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_spark_stats_v0.1_20261109/test_video_spark_stats.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/video_spark_stats_v0.1_20261109/test_video_spark_stats.py",
+        "experiments/ksl/checks/video_api.py",
+        "experiments/ksl/checks/video_stats.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/common/names.py",
+        "experiments/ksl/jobs/pipelines.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_upload_v0.1_20261109/probe_uploaded_video.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/video_upload_v0.1_20261109/probe_uploaded_video.py",
+        "experiments/ksl/uploads/probe.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_upload_v0.1_20261109/serve_video_upload.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/video_upload_v0.1_20261109/serve_video_upload.py",
+        "experiments/ksl/serving/upload_api.py",
+        "experiments/ksl/uploads/store.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_upload_v0.1_20261109/test_video_upload.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/video_upload_v0.1_20261109/test_video_upload.py",
+        "experiments/ksl/checks/video_upload.py",
+        "experiments/ksl/common/folders.py"
+      ]
+    },
+    {
+      "destination": "experiments/02_파이프라인/video_word_checks_v0.1_20261109/test_video_word_cases.py",
+      "kind": "command",
+      "now": [
+        "experiments/02_파이프라인/video_word_checks_v0.1_20261109/test_video_word_cases.py",
+        "experiments/ksl/checks/video_api.py",
+        "experiments/ksl/checks/video_words.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/common/names.py",
+        "experiments/ksl/jobs/pipelines.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/assign_hands_experiment.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/assign_hands_experiment.py",
+        "experiments/ksl/common/files.py",
+        "experiments/ksl/hands/pose_matching.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/batch_assignment_experiment.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/batch_assignment_experiment.py",
+        "experiments/ksl/common/commands.py",
+        "experiments/ksl/common/files.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/datasets/ksl_raw.py",
+        "experiments/ksl/datasets/ksl_videos.py",
+        "experiments/ksl/hands/pose_matching.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/build_aihub_word_segments.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/build_aihub_word_segments.py",
+        "experiments/ksl/common/files.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/datasets/aihub_segments.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/build_mediapipe177_pilot.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/build_mediapipe177_pilot.py",
+        "experiments/ksl/common/files.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/datasets/assigned_coordinates.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/camera_test.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/camera_test.py",
+        "experiments/ksl/recording/checks.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/check_aihub_training_inputs.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/check_aihub_training_inputs.py",
+        "experiments/ksl/common/files.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/datasets/aihub_inputs.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/check_aws_mongodb.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/check_aws_mongodb.py",
+        "experiments/ksl/checks/aws_mongodb.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/check_spark_environment.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/check_spark_environment.py",
+        "experiments/ksl/checks/spark_environment.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/collect_sign_samples.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/collect_sign_samples.py",
+        "experiments/ksl/recording/sequences.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/compare_hand_local_features.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/compare_hand_local_features.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/models/variants.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/compare_new_video_models.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/compare_new_video_models.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/predictions/comparison.py",
+        "experiments/ksl/vocabulary.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/diagnose_hand_labels.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/diagnose_hand_labels.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/hands/labels.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/export_prediction_bundle.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/export_prediction_bundle.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/predictions/bundle.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/extract_ksl_batch.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/extract_ksl_batch.py",
+        "experiments/ksl/common/commands.py",
+        "experiments/ksl/common/files.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/datasets/ksl_raw.py",
+        "experiments/ksl/datasets/ksl_videos.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/extract_one_video.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/extract_one_video.py",
+        "experiments/ksl/common/files.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/datasets/ksl_raw.py",
+        "experiments/ksl/datasets/ksl_videos.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/hand_local_features.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/features/hand_local.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/hand_test.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/hand_test.py",
+        "experiments/ksl/recording/checks.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/normalize_mediapipe177_pilot.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/normalize_mediapipe177_pilot.py",
+        "experiments/ksl/common/files.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/datasets/normalized.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/predict_feature_json.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/predict_feature_json.py",
+        "experiments/ksl/common/files.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/predictions/feature_json.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/predict_mediapipe_video.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/predict_mediapipe_video.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/predictions/video.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/prepare_aihub_baseline.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/prepare_aihub_baseline.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/datasets/aihub_baseline.py",
+        "experiments/ksl/vocabulary.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/prepare_aihub_word_clip.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/prepare_aihub_word_clip.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/datasets/aihub_clip.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/prepare_assignment_v2_baseline.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/prepare_assignment_v2_baseline.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/datasets/assignment_v2.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/prepare_ksl_subset.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/prepare_ksl_subset.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/datasets/ksl_subset.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/prepare_mediapipe_baseline.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/prepare_mediapipe_baseline.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/datasets/mediapipe_baseline.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/project_paths.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/common/folders.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/record_hand_sequence.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/record_hand_sequence.py",
+        "experiments/ksl/recording/sequences.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/record_webcam_clip.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/record_webcam_clip.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/recording/clips.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/replay_hand_sequence.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/replay_hand_sequence.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/review/sequence.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/resample_xy30_pilot.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/resample_xy30_pilot.py",
+        "experiments/ksl/common/files.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/datasets/normalized.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/review_aihub_video.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/review_aihub_video.py",
+        "experiments/ksl/datasets/aihub_keypoints.py",
+        "experiments/ksl/review/aihub.py",
+        "experiments/ksl/review/player.py",
+        "experiments/ksl/vision/video.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/review_mediapipe177.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/review_mediapipe177.py",
+        "experiments/ksl/common/files.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/review/coordinates.py",
+        "experiments/ksl/review/player.py",
+        "experiments/ksl/vision/video.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/review_model_input.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/review_model_input.py",
+        "experiments/ksl/common/files.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/datasets/input_audit.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/review_new_prediction.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/review_new_prediction.py",
+        "experiments/ksl/common/files.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/review/hands.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/review_raw_hands.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/review_raw_hands.py",
+        "experiments/ksl/common/files.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/review/hands.py",
+        "experiments/ksl/vision/raw_hands.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/review_video_coordinates.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/review_video_coordinates.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/landmarks.py",
+        "experiments/ksl/review/coordinates.py",
+        "experiments/ksl/review/player.py",
+        "experiments/ksl/vision/video.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/run_aws_pipeline.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/run_aws_pipeline.py",
+        "experiments/ksl/jobs/aws_roles.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/run_mediapipe_batch.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/run_mediapipe_batch.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/datasets/mediapipe_batch.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/save_hand_sample.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/save_hand_sample.py",
+        "experiments/ksl/recording/snapshot.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/select_gesture_interval.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/select_gesture_interval.py",
+        "experiments/ksl/common/files.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/review/gesture.py",
+        "experiments/ksl/vision/video.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/serve_feature_api.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/serve_feature_api.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/serving/feature_api.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/test_feature_api.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/test_feature_api.py",
+        "experiments/ksl/checks/feature_api.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/track_hands_pilot.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/track_hands_pilot.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/hands/tracking.py",
+        "experiments/ksl/review/hands.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/track_hands_v2_experiment.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/track_hands_v2_experiment.py",
+        "experiments/ksl/hands/tracking.py",
+        "experiments/ksl/review/hands.py"
+      ]
+    },
+    {
+      "destination": "experiments/03_실습코드/train_aihub_knn.py",
+      "kind": "command",
+      "now": [
+        "experiments/03_실습코드/train_aihub_knn.py",
+        "experiments/ksl/common/folders.py",
+        "experiments/ksl/models/training.py"
+      ]
+    },
+    {
+      "destination": "mobile/ios/ios-board/tools/snapshots/main.swift",
+      "kind": "app-update",
+      "now": [
+        "mobile/ios/ios-board/tools/snapshots/main.swift"
+      ]
+    },
+    {
+      "destination": "mobile/ios/ios-board/KSLBoard/UI/Avatar/AvatarScene.swift",
+      "kind": "app-update",
+      "now": [
+        "mobile/ios/ios-board/KSLBoard/UI/Avatar/AvatarScene.swift"
+      ]
+    },
+    {
+      "destination": "mobile/ios/ios-board/KSLBoard/UI/Avatar/AvatarMotion3D.swift",
+      "kind": "app-update",
+      "now": [
+        "mobile/ios/ios-board/KSLBoard/UI/Avatar/AvatarMotion3D.swift"
+      ]
+    },
+    {
+      "destination": "mobile/ios/ios-board/KSLBoard/UI/Avatar/AvatarMotion.swift",
+      "kind": "app-update",
+      "now": [
+        "mobile/ios/ios-board/KSLBoard/UI/Avatar/AvatarMotion.swift"
+      ]
+    },
+    {
+      "destination": "mobile/ios/ios-board/KSLBoard/Sync/ServerConfig.swift",
+      "kind": "app-update",
+      "now": [
+        "mobile/ios/ios-board/KSLBoard/Sync/ServerConfig.swift"
+      ]
+    },
+    {
+      "destination": "mobile/android/expo-board/app.json",
+      "kind": "app-update",
+      "now": [
+        "mobile/android/expo-board/app.json"
+      ]
+    },
+    {
+      "destination": "mobile/android/expo-board/App.js",
+      "kind": "app-update",
+      "now": [
+        "mobile/android/expo-board/App.js"
+      ]
+    },
+    {
+      "destination": "experiments/team-event-validation/learning_attempt_contract.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/events/attempt.py"
+      ]
+    },
+    {
+      "destination": "experiments/team-event-validation/learning_attempt_test_api.py",
+      "kind": "library-copy",
+      "now": [
+        "experiments/ksl/events/probe_api.py",
+        "experiments/ksl/events/team.py"
+      ]
+    },
+    {
+      "destination": "experiments/team-event-validation/test_learning_attempt_stream.py",
+      "kind": "command",
+      "now": [
+        "experiments/team-event-validation/test_learning_attempt_stream.py",
+        "experiments/ksl/common/names.py",
+        "experiments/ksl/events/delivery_check.py"
+      ]
+    },
+    {
+      "destination": "experiments/team-event-validation/test_learning_attempt_mongodb.py",
+      "kind": "command",
+      "now": [
+        "experiments/team-event-validation/test_learning_attempt_mongodb.py",
+        "experiments/ksl/events/options.py",
+        "experiments/ksl/events/requests.py",
+        "experiments/ksl/events/runner.py",
+        "experiments/ksl/events/topics.py"
+      ]
+    }
+  ]
+}
