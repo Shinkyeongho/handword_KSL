@@ -2,12 +2,14 @@
 import http.client
 import json
 from pathlib import Path
+import runpy
 import tempfile
 import threading
 import unittest
+from unittest import mock
 
 from fake_mongo import opened_client
-from support import needs
+from support import EXPERIMENTS, needs
 from ksl.checks.job_service import ANY_INPUT, ControlledPredictor, wait_finished
 from ksl.jobs.errors import ApiError, DuplicateRequest, storage_unavailable
 from ksl.jobs.local_service import LocalJobService
@@ -268,6 +270,35 @@ class HttpAnswers(unittest.TestCase):
             self.service.check_storage = broken
         self.assertEqual((status, answer['error']['code']), (500, 'INTERNAL_ERROR'))
         self.assertNotIn('division', json.dumps(answer))
+
+
+class SecondServer(unittest.TestCase):
+    """같은 포트로 서버를 실수로 한 번 더 켠 경우입니다. 먼저 켠 서버의 작업은 그대로여야 합니다."""
+
+    def test_running_job_is_not_marked_as_failed(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path, predictor = Path(folder) / 'jobs.sqlite3', ControlledPredictor()
+            service = LocalJobService(SqliteJobStore(path), predictor, ANY_INPUT)
+            server = JobServer(0, service)
+            try:
+                job, _ = service.submit(payload('running'))
+                self.assertTrue(predictor.entered.wait(5))
+                with self.assertRaises(OSError):
+                    self.start_again(server.server_port, path)
+                self.assertEqual(service.get(job['sequence_id'])['status'], 'processing')
+            finally:
+                predictor.release.set()
+                server.server_close()
+                service.close()
+
+    def start_again(self, port, path):
+        """실제 명령을 모델 없이 실행합니다. 포트가 열리면 기다리지 않고 바로 끝냅니다."""
+        command = EXPERIMENTS / '02_파이프라인/job_api_v0.1_20261106/serve_job_api.py'
+        options = [command.name, '--port', str(port), '--db', str(path)]
+        with mock.patch('sys.argv', options), mock.patch('ksl.models.predictor.SignFeaturePredictor'), \
+                mock.patch('ksl.serving.job_server.serve_until_stopped',
+                           lambda server, close: (server.server_close(), close())), mock.patch('builtins.print'):
+            runpy.run_path(str(command), run_name='__main__')
 
 
 if __name__ == '__main__':

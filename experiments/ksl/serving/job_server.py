@@ -1,6 +1,7 @@
 """표준 라이브러리만으로 만든 작업 접수 HTTP 서버입니다. 이 컴퓨터(127.0.0.1)에서만 접속됩니다."""
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
+import os
 import re
 
 from ..jobs.errors import ApiError
@@ -14,6 +15,9 @@ def _refuse_constant(name):
 
 class JobServer(ThreadingHTTPServer):
     """service를 나중에 연결할 수 있어, 포트를 먼저 확보한 뒤 저장소를 열 수 있습니다."""
+
+    # Windows에서는 이 값을 켜면 이미 쓰는 포트에 다른 서버가 또 연결됩니다.
+    allow_reuse_address = os.name != 'nt'
 
     def __init__(self, port, service=None):
         self.service = service

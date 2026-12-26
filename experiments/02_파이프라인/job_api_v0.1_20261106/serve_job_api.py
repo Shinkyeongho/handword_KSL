@@ -20,17 +20,18 @@ def main():
     parser.add_argument('--db', type=Path, default=HERE / 'runtime/jobs.sqlite3')
     args = parser.parse_args()
     predictor = SignFeaturePredictor(args.model_dir)
-    store = SqliteJobStore(args.db)
-    service = LocalJobService(store, predictor)
+    # 포트를 먼저 확보해, 이미 실행 중인 서버의 작업을 실패로 바꾸지 않습니다.
+    server = JobServer(args.port)
     try:
-        server = JobServer(args.port, service)
+        store = SqliteJobStore(args.db)
+        server.service = LocalJobService(store, predictor)
     except Exception:
-        service.close()
+        server.server_close()
         raise
     print(f'로컬 비동기 작업 API: http://127.0.0.1:{server.server_port}', flush=True)
     print('작업 저장소:', store.path.resolve(), flush=True)
     print('이 창은 유지하세요. 종료: Ctrl+C / Kafka·MongoDB·AWS 연결 전 시제품', flush=True)
-    serve_until_stopped(server, service.close)
+    serve_until_stopped(server, server.service.close)
 
 
 if __name__ == '__main__':
