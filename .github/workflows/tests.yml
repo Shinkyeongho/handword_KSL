@@ -12,7 +12,12 @@ permissions:
 
 jobs:
   python:
-    runs-on: ubuntu-latest
+    # 실습은 Windows에서 했으므로 Windows에서도 확인한다.
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 15
     steps:
       # 정리하기 전 파일의 해시를 git 기록에서 확인하므로 전체 기록을 받는다.
