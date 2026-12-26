@@ -1,0 +1,24 @@
+{
+  "sent_at": "2026-11-20T04:05:07Z",
+  "count": 1,
+  "events": [
+    {
+      "schema_version": 1,
+      "event_id": "7b1f2c3d-0000-4000-8000-000000000001",
+      "event_type": "recognition_result",
+      "source": "practice",
+      "outcome": "correct",
+      "word": "감사",
+      "predicted_word": "감사",
+      "event_time": "2026-11-20T04:05:06.123Z",
+      "user_id": "7b1f2c3d-0000-4000-8000-000000000002",
+      "session_id": "7b1f2c3d-0000-4000-8000-000000000003",
+      "lesson_id": "lesson-1",
+      "app_version": "1.0",
+      "model_version": "m1",
+      "device": "test",
+      "seq": 3,
+      "attempt": 1
+    }
+  ]
+}

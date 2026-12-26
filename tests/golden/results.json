@@ -1,0 +1,4391 @@
+{
+ "original_commit": "98de9883940b9f605fee0da169c54ff2a211ed83",
+ "knn": {
+  "1": {
+   "guesses": [
+    0,
+    0,
+    2,
+    2,
+    2,
+    2,
+    0,
+    0,
+    3,
+    0,
+    1,
+    2,
+    2,
+    2,
+    0,
+    3,
+    3,
+    2,
+    3,
+    0,
+    3,
+    2,
+    0,
+    1,
+    0,
+    3,
+    2,
+    0,
+    3,
+    2,
+    3,
+    2,
+    0,
+    3,
+    1,
+    1,
+    3,
+    2,
+    2,
+    3
+   ],
+   "votes": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metrics": {
+    "samples": 40,
+    "correct": 8,
+    "accuracy": 0.2,
+    "macro_f1": 0.18154761904761904,
+    "per_class": [
+     {
+      "class_id": "coffee",
+      "support": 10,
+      "precision": 0.2727272727272727,
+      "recall": 0.3,
+      "f1": 0.28571428571428564
+     },
+     {
+      "class_id": "milk",
+      "support": 10,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     {
+      "class_id": "cold",
+      "support": 10,
+      "precision": 0.21428571428571427,
+      "recall": 0.3,
+      "f1": 0.25
+     },
+     {
+      "class_id": "thanks",
+      "support": 10,
+      "precision": 0.18181818181818182,
+      "recall": 0.2,
+      "f1": 0.1904761904761905
+     }
+    ],
+    "confusion_matrix_rows_actual_columns_predicted": [
+     [
+      3,
+      0,
+      2,
+      5
+     ],
+     [
+      2,
+      0,
+      6,
+      2
+     ],
+     [
+      3,
+      2,
+      3,
+      2
+     ],
+     [
+      3,
+      2,
+      3,
+      2
+     ]
+    ]
+   }
+  },
+  "3": {
+   "guesses": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    0,
+    1,
+    0,
+    1,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    2,
+    0,
+    0,
+    2,
+    2,
+    2,
+    1,
+    0,
+    1,
+    2,
+    0,
+    3,
+    2,
+    3,
+    2,
+    0,
+    3,
+    1,
+    1,
+    1,
+    2,
+    2,
+    3
+   ],
+   "votes": [
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.3333333333333333,
+    0.6666666666666666,
+    0.3333333333333333,
+    0.3333333333333333,
+    0.3333333333333333,
+    0.6666666666666666,
+    0.3333333333333333,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.3333333333333333,
+    0.3333333333333333,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.3333333333333333,
+    0.6666666666666666,
+    1.0,
+    0.6666666666666666,
+    0.3333333333333333,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.3333333333333333,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.6666666666666666,
+    0.3333333333333333,
+    0.6666666666666666,
+    0.3333333333333333
+   ],
+   "metrics": {
+    "samples": 40,
+    "correct": 11,
+    "accuracy": 0.275,
+    "macro_f1": 0.25073529411764706,
+    "per_class": [
+     {
+      "class_id": "coffee",
+      "support": 10,
+      "precision": 0.2857142857142857,
+      "recall": 0.2,
+      "f1": 0.23529411764705882
+     },
+     {
+      "class_id": "milk",
+      "support": 10,
+      "precision": 0.14285714285714285,
+      "recall": 0.1,
+      "f1": 0.11764705882352941
+     },
+     {
+      "class_id": "cold",
+      "support": 10,
+      "precision": 0.3,
+      "recall": 0.6,
+      "f1": 0.4
+     },
+     {
+      "class_id": "thanks",
+      "support": 10,
+      "precision": 0.3333333333333333,
+      "recall": 0.2,
+      "f1": 0.25
+     }
+    ],
+    "confusion_matrix_rows_actual_columns_predicted": [
+     [
+      2,
+      2,
+      4,
+      2
+     ],
+     [
+      1,
+      1,
+      7,
+      1
+     ],
+     [
+      1,
+      2,
+      6,
+      1
+     ],
+     [
+      3,
+      2,
+      3,
+      2
+     ]
+    ]
+   }
+  },
+  "5": {
+   "guesses": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    3,
+    2,
+    2,
+    2,
+    1,
+    2,
+    3,
+    3,
+    2,
+    0,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    3,
+    2,
+    0,
+    3,
+    2,
+    3,
+    1,
+    1,
+    3,
+    1,
+    1,
+    3,
+    2,
+    2,
+    1
+   ],
+   "votes": [
+    0.6,
+    0.6,
+    0.4,
+    0.6,
+    0.4,
+    0.6,
+    0.6,
+    0.4,
+    0.4,
+    0.4,
+    0.6,
+    0.4,
+    0.6,
+    0.4,
+    0.6,
+    0.4,
+    0.4,
+    0.4,
+    0.4,
+    0.6,
+    0.4,
+    0.6,
+    0.4,
+    0.4,
+    0.4,
+    0.6,
+    0.8,
+    0.4,
+    0.4,
+    0.4,
+    0.4,
+    0.4,
+    0.6,
+    0.4,
+    0.4,
+    0.6,
+    0.4,
+    0.4,
+    0.4,
+    0.4
+   ],
+   "metrics": {
+    "samples": 40,
+    "correct": 9,
+    "accuracy": 0.225,
+    "macro_f1": 0.1669967930579136,
+    "per_class": [
+     {
+      "class_id": "coffee",
+      "support": 10,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+     },
+     {
+      "class_id": "milk",
+      "support": 10,
+      "precision": 0.1111111111111111,
+      "recall": 0.1,
+      "f1": 0.10526315789473685
+     },
+     {
+      "class_id": "cold",
+      "support": 10,
+      "precision": 0.3333333333333333,
+      "recall": 0.7,
+      "f1": 0.45161290322580644
+     },
+     {
+      "class_id": "thanks",
+      "support": 10,
+      "precision": 0.125,
+      "recall": 0.1,
+      "f1": 0.11111111111111112
+     }
+    ],
+    "confusion_matrix_rows_actual_columns_predicted": [
+     [
+      0,
+      3,
+      4,
+      3
+     ],
+     [
+      0,
+      1,
+      6,
+      3
+     ],
+     [
+      1,
+      1,
+      7,
+      1
+     ],
+     [
+      1,
+      4,
+      4,
+      1
+     ]
+    ]
+   }
+  }
+ },
+ "assignment": {
+  "v1": [
+   {
+    "frame_number": 1,
+    "assignments": [],
+    "status": "await_two_distinct_labels"
+   },
+   {
+    "frame_number": 2,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "label_seed_candidate"
+   },
+   {
+    "frame_number": 3,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 4,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 5,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 6,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 7,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 8,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 9,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 10,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 11,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 12,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 13,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 14,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 15,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 16,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 17,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 18,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 19,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 20,
+    "assignments": [],
+    "status": "no_detections"
+   },
+   {
+    "frame_number": 21,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 22,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 23,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 24,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 25,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 26,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 27,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 28,
+    "assignments": [],
+    "status": "no_detections"
+   },
+   {
+    "frame_number": 29,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 30,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 31,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 32,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 33,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 34,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 35,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 36,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 37,
+    "assignments": [],
+    "status": "invalid_detection"
+   },
+   {
+    "frame_number": 38,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 39,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 40,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 41,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 42,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 43,
+    "assignments": [],
+    "status": "no_detections"
+   },
+   {
+    "frame_number": 44,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 45,
+    "assignments": [],
+    "status": "no_detections"
+   },
+   {
+    "frame_number": 46,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 47,
+    "assignments": [],
+    "status": "await_two_distinct_labels"
+   },
+   {
+    "frame_number": 48,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "label_seed_candidate"
+   },
+   {
+    "frame_number": 49,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 50,
+    "assignments": [],
+    "status": "no_detections"
+   },
+   {
+    "frame_number": 51,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 52,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 53,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 54,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 55,
+    "assignments": [],
+    "status": "no_detections"
+   },
+   {
+    "frame_number": 56,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 57,
+    "assignments": [],
+    "status": "no_detections"
+   },
+   {
+    "frame_number": 58,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "label_seed_candidate"
+   },
+   {
+    "frame_number": 59,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 60,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 61,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 62,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 63,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 64,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 65,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 66,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 67,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 68,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 69,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 70,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 71,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 72,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 73,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 74,
+    "assignments": [],
+    "status": "invalid_detection"
+   },
+   {
+    "frame_number": 75,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 76,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 77,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 78,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 79,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 80,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 81,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 82,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 83,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 84,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 85,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 86,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 87,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 88,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 89,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 90,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 91,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 92,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 93,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 94,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 95,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 96,
+    "assignments": [],
+    "status": "await_two_distinct_labels"
+   },
+   {
+    "frame_number": 97,
+    "assignments": [],
+    "status": "await_two_distinct_labels"
+   },
+   {
+    "frame_number": 98,
+    "assignments": [],
+    "status": "await_two_distinct_labels"
+   },
+   {
+    "frame_number": 99,
+    "assignments": [],
+    "status": "await_two_distinct_labels"
+   },
+   {
+    "frame_number": 100,
+    "assignments": [],
+    "status": "await_two_distinct_labels"
+   },
+   {
+    "frame_number": 113,
+    "assignments": [],
+    "status": "await_two_distinct_labels"
+   },
+   {
+    "frame_number": 114,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "label_seed_candidate"
+   },
+   {
+    "frame_number": 115,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 116,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 117,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 118,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 119,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 120,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 121,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 122,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 123,
+    "assignments": [],
+    "status": "invalid_detection"
+   },
+   {
+    "frame_number": 124,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 125,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 126,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 127,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 128,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 129,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 130,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 131,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 132,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 133,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 134,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 135,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 136,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 137,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 138,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 139,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 140,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 141,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 142,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 143,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 144,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 145,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 146,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 147,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 148,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 149,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 150,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 151,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 152,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 153,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 154,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 155,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 156,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 157,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 158,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 159,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 160,
+    "assignments": [],
+    "status": "invalid_detection"
+   },
+   {
+    "frame_number": 161,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 162,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 163,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 164,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 165,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 166,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 167,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 168,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 169,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 170,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 171,
+    "assignments": [],
+    "status": "no_detections"
+   },
+   {
+    "frame_number": 172,
+    "assignments": [],
+    "status": "distance_too_large"
+   }
+  ],
+  "v2": [
+   {
+    "frame_number": 1,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "partial_label_candidate"
+   },
+   {
+    "frame_number": 2,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "partial_label_candidate"
+   },
+   {
+    "frame_number": 3,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 4,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 5,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 6,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 7,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 8,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 9,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 10,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 11,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 12,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 13,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 14,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 15,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 16,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 17,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 18,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 19,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 20,
+    "assignments": [],
+    "status": "no_detections"
+   },
+   {
+    "frame_number": 21,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 22,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 23,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 24,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 25,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 26,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 27,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 28,
+    "assignments": [],
+    "status": "no_detections"
+   },
+   {
+    "frame_number": 29,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 30,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 31,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 32,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 33,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 34,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 35,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 36,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 37,
+    "assignments": [],
+    "status": "invalid_detection"
+   },
+   {
+    "frame_number": 38,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 39,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 40,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 41,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 42,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 43,
+    "assignments": [],
+    "status": "no_detections"
+   },
+   {
+    "frame_number": 44,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 45,
+    "assignments": [],
+    "status": "no_detections"
+   },
+   {
+    "frame_number": 46,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 47,
+    "assignments": [],
+    "status": "await_reliable_label"
+   },
+   {
+    "frame_number": 48,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "partial_label_candidate"
+   },
+   {
+    "frame_number": 49,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 50,
+    "assignments": [],
+    "status": "no_detections"
+   },
+   {
+    "frame_number": 51,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 52,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 53,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 54,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 55,
+    "assignments": [],
+    "status": "no_detections"
+   },
+   {
+    "frame_number": 56,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 57,
+    "assignments": [],
+    "status": "no_detections"
+   },
+   {
+    "frame_number": 58,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "partial_label_candidate"
+   },
+   {
+    "frame_number": 59,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 60,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 61,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 62,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 63,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 64,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 65,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 66,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 67,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 68,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 69,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 70,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 71,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 72,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 73,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 74,
+    "assignments": [],
+    "status": "invalid_detection"
+   },
+   {
+    "frame_number": 75,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 76,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 77,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 78,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 79,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 80,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 81,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 82,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 83,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 84,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 85,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 86,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 87,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 88,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 89,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 90,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 91,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 92,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 93,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 94,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 95,
+    "assignments": [],
+    "status": "distance_too_large"
+   },
+   {
+    "frame_number": 96,
+    "assignments": [],
+    "status": "await_reliable_label"
+   },
+   {
+    "frame_number": 97,
+    "assignments": [
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "partial_label_candidate"
+   },
+   {
+    "frame_number": 98,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "partial_label_candidate"
+   },
+   {
+    "frame_number": 99,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 100,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 113,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "partial_label_candidate"
+   },
+   {
+    "frame_number": 114,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "partial_label_candidate"
+   },
+   {
+    "frame_number": 115,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 116,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 117,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 118,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 119,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 120,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 121,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 122,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 123,
+    "assignments": [],
+    "status": "invalid_detection"
+   },
+   {
+    "frame_number": 124,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 125,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 126,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 127,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 128,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 129,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 130,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 131,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 132,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 133,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 134,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 135,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 136,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 137,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 138,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 139,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 140,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 141,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 142,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 143,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 144,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 145,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 146,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 147,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 148,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 149,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 150,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 151,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 152,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 153,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 154,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 155,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 156,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 157,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 158,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 159,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 160,
+    "assignments": [],
+    "status": "invalid_detection"
+   },
+   {
+    "frame_number": 161,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 162,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 163,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 164,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 165,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 166,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 167,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 168,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 169,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Left"
+     },
+     {
+      "detection_index": 1,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 170,
+    "assignments": [
+     {
+      "detection_index": 0,
+      "side": "Right"
+     }
+    ],
+    "status": "position_candidate"
+   },
+   {
+    "frame_number": 171,
+    "assignments": [],
+    "status": "no_detections"
+   },
+   {
+    "frame_number": 172,
+    "assignments": [],
+    "status": "distance_too_large"
+   }
+  ]
+ },
+ "request_fingerprints": {
+  "plain": "e57f5d37865437a82e1108bafb4e5213dfe7e9085f5c253341ebbab30cac5faf",
+  "reordered": "e57f5d37865437a82e1108bafb4e5213dfe7e9085f5c253341ebbab30cac5faf",
+  "korean": "683d72d6380b18cda25c5797dfa54bec55d9ce8d8962566555b0095de603c73d",
+  "number": "4e07408562bedb8b60ce05c1decfe3ad16b72230967de01f640b7e4729b49fce",
+  "text": "97aff561747b75bffc627edea16dc0a88c6188a673d41cdf8b390b863a7730fa"
+ },
+ "saved_paths": {
+  "ksl_data": "04_데이터/ksl_data/파일",
+  "models": "04_데이터/models/파일",
+  "recordings": "04_데이터/recordings/파일",
+  "samples": "04_데이터/samples/파일",
+  "sequences": "04_데이터/sequences/파일",
+  "new_sign.mp4": "04_데이터/new_sign.mp4/파일",
+  "job_api_v0.1_20261106": "02_파이프라인/job_api_v0.1_20261106/파일",
+  "video_jobs_v0.1_20261109": "02_파이프라인/video_jobs_v0.1_20261109/파일",
+  "video_spark_stats_v0.1_20261109": "02_파이프라인/video_spark_stats_v0.1_20261109/파일",
+  "kafka_job_api_v0.1_20261106": "02_파이프라인/kafka_job_api_v0.1_20261106/파일",
+  "mongo_job_api_v0.1_20261106": "02_파이프라인/mongo_job_api_v0.1_20261106/파일",
+  "spark_stats_v0.1_20261106": "02_파이프라인/spark_stats_v0.1_20261106/파일",
+  "video_pipeline_v0.1_20261109": "02_파이프라인/video_pipeline_v0.1_20261109/파일",
+  "video_recovery_checks_v0.1_20261109": "02_파이프라인/video_recovery_checks_v0.1_20261109/파일",
+  "video_reference_checks_v0.1_20261109": "02_파이프라인/video_reference_checks_v0.1_20261109/파일",
+  "video_upload_v0.1_20261109": "02_파이프라인/video_upload_v0.1_20261109/파일",
+  "video_word_checks_v0.1_20261109": "02_파이프라인/video_word_checks_v0.1_20261109/파일",
+  "train_aihub_knn.py": "03_실습코드/train_aihub_knn.py/파일",
+  "hand_local_features.py": "03_실습코드/hand_local_features.py/파일",
+  "track_hands_v2_experiment.py": "03_실습코드/track_hands_v2_experiment.py/파일",
+  "04_데이터": "04_데이터/파일",
+  "새 폴더": "새 폴더/파일"
+ },
+ "attempts": [
+  {
+   "accepted": {
+    "schema_version": 1,
+    "event_id": "golden-1",
+    "target_word": "커피",
+    "predicted_word": "커피",
+    "occurred_at": "2026-11-20T01:00:10.000Z"
+   }
+  },
+  {
+   "refused": "ValueError: 지원하는 schema_version은 정수 1입니다."
+  },
+  {
+   "refused": "ValueError: 지원하는 schema_version은 정수 1입니다."
+  },
+  {
+   "refused": "ValueError: event_id는 1~128자의 영문·숫자·밑줄·하이픈이어야 합니다."
+  },
+  {
+   "refused": "ValueError: event_id는 1~128자의 영문·숫자·밑줄·하이픈이어야 합니다."
+  },
+  {
+   "refused": "ValueError: event_id는 1~128자의 영문·숫자·밑줄·하이픈이어야 합니다."
+  },
+  {
+   "refused": "ValueError: 지원하지 않는 단어입니다."
+  },
+  {
+   "accepted": {
+    "schema_version": 1,
+    "event_id": "golden-1",
+    "target_word": "커피",
+    "predicted_word": "기타",
+    "occurred_at": "2026-11-20T01:00:10.000Z"
+   }
+  },
+  {
+   "accepted": {
+    "schema_version": 1,
+    "event_id": "golden-1",
+    "target_word": "커피",
+    "predicted_word": null,
+    "occurred_at": "2026-11-20T01:00:10.000Z"
+   }
+  },
+  {
+   "refused": "ValueError: 지원하지 않는 단어입니다."
+  },
+  {
+   "refused": "KeyError: 'predicted_word'"
+  },
+  {
+   "accepted": {
+    "schema_version": 1,
+    "event_id": "golden-1",
+    "target_word": "커피",
+    "predicted_word": "커피",
+    "occurred_at": "2026-11-20T01:00:10.000Z",
+    "note": 1
+   }
+  },
+  {
+   "accepted": {
+    "schema_version": 1,
+    "event_id": "golden-1",
+    "target_word": "커피",
+    "predicted_word": "커피",
+    "occurred_at": "2026-11-20T01:00:10.000Z"
+   }
+  },
+  {
+   "accepted": {
+    "schema_version": 1,
+    "event_id": "golden-1",
+    "target_word": "커피",
+    "predicted_word": "커피",
+    "occurred_at": "2026-11-20T01:00:10.500Z"
+   }
+  },
+  {
+   "refused": "ValueError: occurred_at은 UTC 표기가 있는 ISO 8601 시각이어야 합니다."
+  },
+  {
+   "refused": "ValueError: occurred_at은 UTC 표기가 있는 ISO 8601 시각이어야 합니다."
+  },
+  {
+   "refused": "ValueError: occurred_at은 UTC 표기가 있는 ISO 8601 시각이어야 합니다."
+  },
+  {
+   "refused": "ValueError: month must be in 1..12"
+  },
+  {
+   "refused": "ValueError: occurred_at은 UTC 표기가 있는 ISO 8601 시각이어야 합니다."
+  }
+ ],
+ "team_events": [
+  {
+   "accepted": {
+    "schema_version": 1,
+    "event_id": "7b1f2c3d-0000-4000-8000-000000000001",
+    "target_word": "감사",
+    "predicted_word": "감사",
+    "occurred_at": "2026-11-20T04:05:06.123Z"
+   }
+  },
+  {
+   "accepted": {
+    "schema_version": 1,
+    "event_id": "7b1f2c3d-0000-4000-8000-000000000001",
+    "target_word": "감사",
+    "predicted_word": null,
+    "occurred_at": "2026-11-20T04:05:06.123Z"
+   }
+  },
+  {
+   "refused": "ValueError: 지원하지 않는 단어입니다."
+  },
+  {
+   "refused": "ValueError: occurred_at은 UTC 표기가 있는 ISO 8601 시각이어야 합니다."
+  },
+  {
+   "refused": "ValueError: 지원하는 schema_version은 정수 1입니다."
+  },
+  {
+   "refused": "KeyError: 'event_id'"
+  }
+ ],
+ "team_batches": [
+  {
+   "accepted": {
+    "schema_version": 1,
+    "event_id": "7b1f2c3d-0000-4000-8000-000000000001",
+    "event_type": "recognition_result",
+    "source": "practice",
+    "outcome": "correct",
+    "word": "감사",
+    "predicted_word": "감사",
+    "event_time": "2026-11-20T04:05:06.123Z",
+    "user_id": "7b1f2c3d-0000-4000-8000-000000000002",
+    "session_id": "7b1f2c3d-0000-4000-8000-000000000003",
+    "lesson_id": "lesson-1",
+    "app_version": "1.0",
+    "model_version": "m1",
+    "device": "test",
+    "seq": 3,
+    "attempt": 1
+   }
+  },
+  {
+   "refused": "ValueError: expected a correct practice recognition result"
+  },
+  {
+   "refused": "ValueError: expected a correct practice recognition result"
+  },
+  {
+   "refused": "ValueError: expected a correct practice recognition result"
+  },
+  {
+   "refused": "ValueError: invalid seq or attempt"
+  },
+  {
+   "refused": "ValueError: invalid seq or attempt"
+  },
+  {
+   "refused": "ValueError: invalid seq or attempt"
+  },
+  {
+   "refused": "ValueError: invalid device"
+  },
+  {
+   "refused": "ValueError: invalid device"
+  },
+  {
+   "refused": "KeyError: 'lesson_id'"
+  },
+  {
+   "refused": "ValueError: badly formed hexadecimal UUID string"
+  },
+  {
+   "accepted": {
+    "schema_version": 1,
+    "event_id": "7b1f2c3d-0000-4000-8000-000000000001",
+    "event_type": "recognition_result",
+    "source": "practice",
+    "outcome": "correct",
+    "word": "감사",
+    "predicted_word": "감사",
+    "event_time": "2026-11-20T04:05:06.123Z",
+    "user_id": "7b1f2c3d-0000-4000-8000-000000000002",
+    "session_id": "7b1f2c3d-0000-4000-8000-000000000003",
+    "lesson_id": "lesson-1",
+    "app_version": "1.0",
+    "model_version": "m1",
+    "device": "test",
+    "seq": 3,
+    "attempt": 1
+   }
+  },
+  {
+   "accepted": {
+    "schema_version": 1,
+    "event_id": "7b1f2c3d-0000-4000-8000-000000000001",
+    "event_type": "recognition_result",
+    "source": "practice",
+    "outcome": "correct",
+    "word": "감사",
+    "predicted_word": "감사",
+    "event_time": "2026-11-20T04:05:06.123Z",
+    "user_id": "7b1f2c3d-0000-4000-8000-000000000002",
+    "session_id": "7b1f2c3d-0000-4000-8000-000000000003",
+    "lesson_id": "lesson-1",
+    "app_version": "1.0",
+    "model_version": "m1",
+    "device": "test",
+    "seq": 3,
+    "attempt": 1
+   }
+  },
+  {
+   "refused": "ValueError: expected a batch with one test event"
+  },
+  {
+   "refused": "ValueError: expected a batch with one test event"
+  },
+  {
+   "refused": "ValueError: occurred_at은 UTC 표기가 있는 ISO 8601 시각이어야 합니다."
+  },
+  {
+   "refused": "ValueError: expected sent_at, count, events"
+  },
+  {
+   "refused": "ValueError: expected sent_at, count, events"
+  },
+  {
+   "refused": "ValueError: expected a batch with one test event"
+  },
+  {
+   "refused": "ValueError: expected a correct practice recognition result"
+  },
+  {
+   "refused": "ValueError: expected a batch with one test event"
+  },
+  {
+   "refused": "ValueError: expected sent_at, count, events"
+  },
+  {
+   "refused": "ValueError: expected sent_at, count, events"
+  }
+ ],
+ "feature_inputs": [
+  {
+   "refused": "ValueError: 특징 요청 버전이 다릅니다."
+  },
+  {
+   "refused": "ValueError: 특징 요청 버전이 다릅니다."
+  },
+  {
+   "accepted": null
+  },
+  {
+   "refused": "ValueError: 특징 요청 버전이 다릅니다."
+  },
+  {
+   "refused": "ValueError: 특징 입력의 request_id가 필요합니다."
+  },
+  {
+   "refused": "ValueError: 특징 입력의 request_id가 필요합니다."
+  },
+  {
+   "refused": "ValueError: 전처리 버전·입력 의미를 확인하세요. 원시 XYZ 입력은 받지 않습니다."
+  },
+  {
+   "refused": "ValueError: 전처리 버전·입력 의미를 확인하세요. 원시 XYZ 입력은 받지 않습니다."
+  },
+  {
+   "refused": "ValueError: features는 숫자로 된 (30,177) 배열이어야 합니다."
+  },
+  {
+   "refused": "ValueError: features는 숫자로 된 (30,177) 배열이어야 합니다."
+  },
+  {
+   "refused": "ValueError: features는 숫자로 된 (30,177) 배열이어야 합니다."
+  },
+  {
+   "refused": "ValueError: 사용 가능한 손 좌표가 없습니다."
+  },
+  {
+   "refused": "ValueError: 검출 마스크는 0 또는 1이어야 합니다."
+  },
+  {
+   "refused": "ValueError: 입력의 미검출 XY는 0이어야 합니다."
+  },
+  {
+   "refused": "ValueError: 입력은 유한한 값의 (30,177) 또는 (N,30,177)이어야 합니다."
+  }
+ ]
+}
