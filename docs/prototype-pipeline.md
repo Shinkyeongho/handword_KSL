@@ -25,7 +25,7 @@ flowchart LR
 
 작업과 발행 대기 정보를 같은 MongoDB 문서에 기록하는 Outbox를 구현했습니다. 발행 작업은 미발행 항목을 찾아 Kafka에 보내고 발행 상태를 갱신합니다. 소비·저장 단계의 ID 검사를 함께 사용해 재전송을 다룹니다.
 
-[작업·발행 코드](../experiments/02_파이프라인/kafka_job_api_v0.1_20261106/kafka_job_pipeline.py) · [영상 워커](../experiments/02_파이프라인/video_jobs_v0.1_20261109/video_job_pipeline.py)
+[작업 접수](../experiments/ksl/jobs/queued_service.py) · [발행](../experiments/ksl/jobs/outbox.py) · [워커](../experiments/ksl/jobs/worker.py) · 실행 명령: [특징](../experiments/02_파이프라인/kafka_job_api_v0.1_20261106/kafka_job_pipeline.py), [영상](../experiments/02_파이프라인/video_jobs_v0.1_20261109/video_job_pipeline.py)
 
 ## Kafka 토픽·키·실습 설정
 
@@ -48,7 +48,7 @@ flowchart LR
 
 1분 집계는 F.window(event_time, '1 minute')를 사용한 Tumbling 집계입니다. 실습의 event_time은 Kafka publish timestamp이며 time_basis에도 이를 기록합니다. 모바일 이벤트의 앱 발생 시각과 구분합니다.
 
-[특징 집계 코드](../experiments/02_파이프라인/spark_stats_v0.1_20261106/spark_recognition_stats.py) · [영상 집계 코드](../experiments/02_파이프라인/video_spark_stats_v0.1_20261109/spark_video_stats.py)
+[이벤트 조건](../experiments/ksl/stats/event_rules.py) · [원장](../experiments/ksl/stats/ledger.py) · [집계](../experiments/ksl/stats/counts.py) · 실행 명령: [특징](../experiments/02_파이프라인/spark_stats_v0.1_20261106/spark_recognition_stats.py), [영상](../experiments/02_파이프라인/video_spark_stats_v0.1_20261109/spark_video_stats.py)
 
 ## 자원·처리 설정
 

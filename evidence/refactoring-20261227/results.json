@@ -1,0 +1,61 @@
+{
+  "scope": "리팩토링 전후의 실행 결과 비교. 가상 자료만 사용했고 팀 서버와 운영 DB에는 접속하지 않음",
+  "before_commit": "98de9883940b9f605fee0da169c54ff2a211ed83",
+  "checked_on": "2026-12-27",
+  "environment": {
+    "os": "Linux x86_64",
+    "python": "3.12.3",
+    "java": "21.0.13.1",
+    "mongodb": "8.3.18",
+    "kafka": "4.1.2",
+    "pyspark": "4.0.3",
+    "mediapipe": "1.2.0",
+    "opencv_contrib_python": "5.0.0.93",
+    "numpy": "2.5.4"
+  },
+  "comparisons": [
+    {
+      "name": "실습 명령 (03_실습코드)",
+      "steps": 240,
+      "same_steps": 240,
+      "created_files": 8237,
+      "files_with_expected_differences": 138,
+      "expected_differences": "새로 만든 모델과 기록에 적히는 코드 해시, 코드 파일 경로, 패키지 해시 항목",
+      "compared": "화면 출력, 종료 코드, 창에 그린 화면의 해시, 만든 파일의 내용",
+      "input": "공개된 손 사진으로 만든 가상 영상 124개와 같은 형식의 라벨, 좌표 자료. 관절 좌표는 모의 검출기가 돌려줌",
+      "real_mediapipe": "영상 4개의 좌표 추출과 손 배정은 실제 MediaPipe로 비교"
+    },
+    {
+      "name": "서버 명령 (02_파이프라인, team-event-validation)",
+      "steps_before": 431,
+      "steps_after": 401,
+      "same_steps": 400,
+      "different_step": "일부러 낸 Spark 오류의 기록에 찍힌 파일 위치",
+      "removed_steps": "지운 사본 파일의 도움말 30단계",
+      "created_files": 219,
+      "different_files": 0,
+      "compared": "화면 출력, 종료 코드, HTTP 응답, MongoDB와 SQLite에 저장된 문서, Kafka 메시지, 만든 파일의 내용"
+    },
+    {
+      "name": "원래 검사 명령으로 새 서버 확인",
+      "steps": 423,
+      "same_steps": 422,
+      "different_step": "작업이 끝날 때까지 상태를 조회한 횟수가 1회 다름",
+      "method": "팀 프로젝트의 검사 코드는 그대로 두고, 검사가 켜는 서버와 워커만 정리한 코드로 바꿔 실행"
+    },
+    {
+      "name": "점검 도구 (tools)",
+      "performance_audit_cases": 897,
+      "different_cases": 0,
+      "diagrams": 2,
+      "different_diagrams": 0,
+      "note": "도식은 줄바꿈 문자를 빼고 비교"
+    }
+  ],
+  "masked_values": ["실행 시각", "무작위 번호", "걸린 시간", "Spark 묶음 번호", "포트 번호"],
+  "mistake_checks": {
+    "automatic_tests": {"inserted": 74, "found": 74, "missed_before_tests_were_added": 18},
+    "before_after_comparison": {"inserted": 12, "found": 12, "missed_before_inputs_were_added": 1}
+  },
+  "not_checked": ["실제 촬영 영상과 팀의 학습 데이터", "팀 AWS 서버, SSH 터널, PrivateLink", "Windows 실행", "처리 속도", "앱 소스"]
+}

@@ -112,7 +112,8 @@
 | 단어 회귀 | 우유·감사·춥다, 고정 영상·구간 | 18개 검사 통과 | 11월 9일 저장 보고 |
 | 중단·복구 | 워커 대기·재개, Spark 중단·동일 checkpoint 재개 | 4단계 각 3개 확인 항목 | 11월 9일 저장 보고 |
 | 통합본 함수 검사 | 정규화·30프레임·마스크·특징·kNN·FPS | 7개 검사 통과 | 11월 26일 직접 실행 |
+| 리팩토링 전후 비교 | 가상 자료로 실습 명령 240단계, 서버·Kafka·Spark 명령 401단계 | 코드 해시·경로·오류 위치를 빼고 같은 결과 | 12월 27일 직접 실행 |
 
 학습 결과는 32건의 소규모 고정 분할에 한정하며 모바일 r0006 정확도와 구분합니다. 과거 보고서는 원본 SHA-256과 선택된 결과 필드로 연결했습니다. 함수 검사는 합성 배열·표본으로 실제 코드의 불변 조건을 확인했습니다.
 
-[학습 결과](../evidence/model-development.json) · [파이프라인 결과](../evidence/pipeline-regression.json) · [통합본 검사](../evidence/package-validation.json)
+[학습 결과](../evidence/model-development.json) · [파이프라인 결과](../evidence/pipeline-regression.json) · [통합본 검사](../evidence/package-validation.json) · [리팩토링 기록](refactoring.md)

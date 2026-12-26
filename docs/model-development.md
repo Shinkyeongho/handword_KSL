@@ -37,7 +37,7 @@ AIHub 기준 124개 시퀀스를 사용했습니다. 클래스는 coffee, milk, 
 
 ## 손 모양과 위치를 나눈 특징 실험
 
-hand_local_features.py는 세 가지 변환을 구현합니다.
+[features/hand_local.py](../experiments/ksl/features/hand_local.py)는 세 가지 변환을 구현합니다.
 
 | 변형 | 처리 | 출력 차원 |
 |---|---|---|

@@ -23,7 +23,7 @@ git pull --ff-only origin main
 git status --short
 # 수정 파일과 도식을 확인한 뒤 진행합니다.
 python tools/verify_package.py
-git add README.md docs evidence assets mobile experiments server tests tools .gitignore .gitattributes requirements-verification.txt
+git add README.md docs evidence assets .github mobile experiments server tests tools .gitignore .gitattributes requirements-verification.txt
 git commit -m "docs: update team project submission"
 git push origin main
 ```

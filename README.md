@@ -6,6 +6,11 @@
 
 MediaPipe 좌표 추출·품질 검사와 kNN 학습 실험에서 시작해, 영상 비동기 작업·Kafka·Spark 검사를 거쳐 실제 모바일 학습 이벤트를 AWS MongoDB까지 연결했습니다. 개발 과정의 소스, 현재 앱·서버 구조, 실행 근거를 하나의 저장소에서 추적할 수 있도록 구성했습니다.
 
+| 구간 | 커밋 | 내용 |
+|---|---|---|
+| 팀 프로젝트 | `98de988`까지 | 아래에 설명하는 앱, 서버, 실습 코드, 문서와 검증 결과 |
+| 신경호의 리팩토링 | 그 뒤 | 실습 코드(`experiments/`)와 점검 도구(`tools/`)의 구조 정리, 자동 시험. 계산과 화면 안내는 그대로입니다. 앱 소스와 서버 자료는 바꾸지 않았습니다. [리팩토링 기록](docs/refactoring.md) |
+
 | 구성 | 구현·수행 내용 |
 |---|---|
 | 데이터·학습 실험 | MediaPipe 배치 추출, 결측 마스크·손 배정·정규화, 124시퀀스 분할, kNN·특징 비교 |
@@ -169,13 +174,13 @@ iOS는 SceneKit 3D 본보기를 회전해 볼 수 있습니다. Android는 해�
 
 | 기술 구현 | 구현 내용 | 코드 |
 |---|---|---|
-| 녹화 시각·파일 관리 | 실제 프레임 시각으로 FPS 계산, 프레임 크기 검사·임시 파일 저장 | [record_webcam_clip.py](experiments/03_실습코드/record_webcam_clip.py) |
-| 손 슬롯 안정화 | 라벨·이전 손목 위치로 배정, 모호한 후보 보류 | [track_hands_v2_experiment.py](experiments/03_실습코드/track_hands_v2_experiment.py) |
-| 좌표·결측 분리 | 원시 XYZ·NaN·검출 마스크와 학습용 0 채움을 구분 | [build_mediapipe177_pilot.py](experiments/03_실습코드/build_mediapipe177_pilot.py) |
-| 기준 좌표 정규화 | 어깨 중심·너비 정규화와 복원 오차 검사 | [normalize_mediapipe177_pilot.py](experiments/03_실습코드/normalize_mediapipe177_pilot.py) |
-| 시간 길이 통일 | 30개 프레임을 선택하고 원본 인덱스·시각 보존 | [resample_xy30_pilot.py](experiments/03_실습코드/resample_xy30_pilot.py) |
-| 학습 입력 검증 | 124개 시퀀스·라벨·분할·배열·파일 해시 대조 | [prepare_mediapipe_baseline.py](experiments/03_실습코드/prepare_mediapipe_baseline.py) |
-| 모델 선택·평가 | validation에서 k 선택, test 고정 평가·혼동 행렬·저장 후 재예측 | [train_aihub_knn.py](experiments/03_실습코드/train_aihub_knn.py) |
+| 녹화 시각·파일 관리 | 실제 프레임 시각으로 FPS 계산, 프레임 크기 검사·임시 파일 저장 | [record_webcam_clip.py](experiments/03_실습코드/record_webcam_clip.py) → [recording/clips.py](experiments/ksl/recording/clips.py) |
+| 손 슬롯 안정화 | 라벨·이전 손목 위치로 배정, 모호한 후보 보류 | [hands/assignment.py](experiments/ksl/hands/assignment.py) |
+| 좌표·결측 분리 | 원시 XYZ·NaN·검출 마스크와 학습용 0 채움을 구분 | [build_mediapipe177_pilot.py](experiments/03_실습코드/build_mediapipe177_pilot.py) → [datasets/assigned_coordinates.py](experiments/ksl/datasets/assigned_coordinates.py) |
+| 기준 좌표 정규화 | 어깨 중심·너비 정규화와 복원 오차 검사 | [normalize_mediapipe177_pilot.py](experiments/03_실습코드/normalize_mediapipe177_pilot.py) → [features/normalize.py](experiments/ksl/features/normalize.py) |
+| 시간 길이 통일 | 30개 프레임을 선택하고 원본 인덱스·시각 보존 | [resample_xy30_pilot.py](experiments/03_실습코드/resample_xy30_pilot.py) → [features/resample.py](experiments/ksl/features/resample.py) |
+| 학습 입력 검증 | 124개 시퀀스·라벨·분할·배열·파일 해시 대조 | [prepare_mediapipe_baseline.py](experiments/03_실습코드/prepare_mediapipe_baseline.py) → [datasets/mediapipe_baseline.py](experiments/ksl/datasets/mediapipe_baseline.py) |
+| 모델 선택·평가 | validation에서 k 선택, test 고정 평가·혼동 행렬·저장 후 재예측 | [train_aihub_knn.py](experiments/03_실습코드/train_aihub_knn.py) → [models/training.py](experiments/ksl/models/training.py) |
 
 ### 학습 실험의 결과와 해석
 
@@ -588,7 +593,7 @@ Spark 시제품은 foreachBatch에서 이벤트의 종류·버전·필수 ID를 
 
 위 범위는 서로 겹칠 수 있으므로 합산해 전체 처리 건수로 사용하지 않습니다.
 
-[복구 검사 코드](experiments/02_파이프라인/video_recovery_checks_v0.1_20261109/test_video_recovery.py) · [원장·집계 코드](experiments/02_파이프라인/video_spark_stats_v0.1_20261109/spark_video_stats.py) · [저장된 회귀·복구 결과](evidence/pipeline-regression.json) · [서버 배포·검증 보고](server/aws-deployment-report.md)
+[복구 검사 코드](experiments/ksl/checks/recovery.py) · [원장 코드](experiments/ksl/stats/ledger.py) · [집계 코드](experiments/ksl/stats/counts.py) · [저장된 회귀·복구 결과](evidence/pipeline-regression.json) · [서버 배포·검증 보고](server/aws-deployment-report.md)
 
 ## 예외 처리와 운영 개선
 
@@ -670,6 +675,7 @@ Spark 시제품은 foreachBatch에서 이벤트의 종류·버전·필수 ID를 
 | 문서 | 내용 |
 |---|---|
 | [소스·실행 안내](docs/source-map.md) | 실험·모바일·서버 코드 경계, 실행 단위, 출처·해시 |
+| [리팩토링 기록](docs/refactoring.md) | 실습 코드의 구조, 전후 결과를 비교한 방법, 자동 시험 |
 | [MediaPipe 개발](docs/mediapipe-development.md) | 손 배정·결측·정규화·30프레임·입력 계약 |
 | [학습·평가](docs/model-development.md) | 124개 분할·kNN·특징 비교·평가 해석 |
 | [비동기 작업·복구](docs/prototype-pipeline.md) | 작업 API·Outbox·Kafka·1분 집계·중단 복구 |

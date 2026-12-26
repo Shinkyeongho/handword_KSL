@@ -14,7 +14,7 @@
 | 실습 토픽 설계 | requested·completed·failed, 각 파티션·복제 1, 24시간 보관, acks=all | Kafka 초기화 코드·Compose |
 | 토픽·파티션을 이용한 추적 | 학습 이벤트 토픽과 user_id 키 사용, 파티션·오프셋 조회 | 이벤트 ID별 발행 위치 대조 |
 | Spark 스트리밍 처리 | 상시 Kafka 소비와 학습 통계 계산 | 서버 담당자의 상시 작업·집계 구현 보고 |
-| 실습 명시 스키마·1분 집계 | 원장 DataFrame의 명시 스키마, F.window 기반 1분 Tumbling 집계 | spark_video_stats.py·검사 기록 |
+| 실습 명시 스키마·1분 집계 | 원장 DataFrame의 명시 스키마, F.window 기반 1분 Tumbling 집계 | [stats/counts.py](../experiments/ksl/stats/counts.py)·검사 기록 |
 | 실습 중복·재시작 | event_id·fingerprint·절대값 집계 갱신, 동일 체크포인트 복구 | 중복 3회 재전달·4단계 복구 기록 |
 | 자원·배치 설정 | local[1]·768m·셔플 1·배치 100·5초 trigger·cache·bulk_write | Spark 실습 코드 |
 | 체크포인트와 재처리 | 소비 위치 관리, 특정 오프셋의 누락 이벤트 배치 재처리 | 누락 4건 복구 후 기존 기록 포함 28건 대조 보고 |

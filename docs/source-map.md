@@ -11,8 +11,9 @@ mobile/
   ios/ios/KSLSign/           MediaPipe Capture·Core ML·전처리
   android/expo-board/        Expo·WebView·JavaScript GRU
 experiments/
-  03_실습코드/               녹화·MediaPipe·전처리·학습·평가
-  02_파이프라인/             특징·영상 작업 API·Kafka·Spark·검사
+  ksl/                       실습 명령이 함께 쓰는 코드(역할별 폴더)
+  03_실습코드/               녹화·MediaPipe·전처리·학습·평가 명령
+  02_파이프라인/             특징·영상 작업 API·Kafka·Spark·검사 명령
   kafka_local_v0.1_20261106/  실제 로컬 Kafka Compose
   team-event-validation/    합성 학습 이벤트·MongoDB 통합 검사 도구
 server/
@@ -20,25 +21,29 @@ server/
   README.md                 모바일 경로의 실행 구성 설명
 docs/                       기술 설명·데이터 계약·ERD·운영·발표
 evidence/                   집계 결과·원본 해시·소스 출처
-tests/                      통합본의 배열·변환·평가 함수 검사
-tools/                      패키지 무결성 검사
+tests/                      계산·요청 규칙·저장·명령 도움말의 자동 시험
+tools/                      패키지 무결성 검사·성능 보고서 감사
 ```
 
-experiments는 실제 개발 과정의 실행 단위를 보존합니다. 현재 앱 서버는 서버 담당자의 배포 보고와 운영 검증으로 설명하고, 실습 HTTP API를 실제 배포 FastAPI 코드와 혼동하지 않습니다.
+experiments는 실제 개발 과정의 실행 단위를 보존합니다. 명령은 이전과 같은 폴더와 이름으로 실행하고, 폴더마다 복사해 두었던 코드는 `ksl/` 한 벌로 합쳤습니다. 정리한 내용은 [리팩토링 기록](refactoring.md)에 있습니다. 현재 앱 서버는 서버 담당자의 배포 보고와 운영 검증으로 설명하고, 실습 HTTP API를 실제 배포 FastAPI 코드와 혼동하지 않습니다.
 
 ## MediaPipe·학습 코드 읽기 순서
 
-1. experiments/03_실습코드/record_webcam_clip.py: 녹화·시각·파일 저장
-2. review_raw_hands.py → track_hands_pilot.py: 원시 검출·손 배정
-3. build_mediapipe177_pilot.py → normalize_mediapipe177_pilot.py: 좌표 조립·정규화
-4. resample_xy30_pilot.py → prepare_mediapipe_baseline.py: 길이·특징·분할
-5. train_aihub_knn.py → compare_hand_local_features.py: 기준선·특징 비교
-6. 02_파이프라인/video_jobs_v0.1_20261109: 입력을 비동기 작업으로 연결
-7. 02_파이프라인/video_spark_stats_v0.1_20261109: 이벤트 원장·통계·재처리
+명령은 experiments/03_실습코드에, 실제 처리는 experiments/ksl에 있습니다.
+
+| 순서 | 명령 | 처리 코드 | 내용 |
+|---|---|---|---|
+| 1 | record_webcam_clip.py | [recording/clips.py](../experiments/ksl/recording/clips.py) | 녹화·시각·파일 저장 |
+| 2 | review_raw_hands.py → track_hands_pilot.py | [vision/raw_hands.py](../experiments/ksl/vision/raw_hands.py), [hands/assignment.py](../experiments/ksl/hands/assignment.py) | 원시 검출·손 배정 |
+| 3 | build_mediapipe177_pilot.py → normalize_mediapipe177_pilot.py | [hands/joints.py](../experiments/ksl/hands/joints.py), [features/normalize.py](../experiments/ksl/features/normalize.py) | 좌표 조립·정규화 |
+| 4 | resample_xy30_pilot.py → prepare_mediapipe_baseline.py | [features/resample.py](../experiments/ksl/features/resample.py), [datasets/mediapipe_baseline.py](../experiments/ksl/datasets/mediapipe_baseline.py) | 길이·특징·분할 |
+| 5 | train_aihub_knn.py → compare_hand_local_features.py | [models/knn.py](../experiments/ksl/models/knn.py), [features/hand_local.py](../experiments/ksl/features/hand_local.py) | 기준선·특징 비교 |
+| 6 | 02_파이프라인/video_jobs_v0.1_20261109 | [jobs/](../experiments/ksl/jobs), [serving/video_job_api.py](../experiments/ksl/serving/video_job_api.py) | 입력을 비동기 작업으로 연결 |
+| 7 | 02_파이프라인/video_spark_stats_v0.1_20261109 | [stats/](../experiments/ksl/stats) | 이벤트 원장·통계·재처리 |
 
 ## 실행 옵션과 의존성
 
-실습 Python 파일은 개별 CLI 실행 단위입니다. 각 파이프라인 폴더의 requirements.txt는 해당 실습에서 사용한 버전을 보존합니다. 원본 데이터·모델 경로는 코드의 --help와 인자로 확인합니다.
+03_실습코드, 02_파이프라인, team-event-validation의 Python 파일은 개별 CLI 실행 단위입니다. 옆에 있는 `ksl/`을 찾아 쓰므로 experiments 폴더의 구성을 유지한 채 실행합니다. 각 파이프라인 폴더의 requirements.txt는 해당 실습에서 사용한 버전을 보존합니다. 원본 데이터·모델 경로는 코드의 --help와 인자로 확인합니다.
 
 ```powershell
 python experiments/03_실습코드/train_aihub_knn.py --help
@@ -76,4 +81,6 @@ python -m unittest discover -s tests -v
 python tools/verify_package.py
 ```
 
-tests는 합성 배열로 원시 좌표의 정규화·프레임 선택·특징 변환·kNN 동률·평가 함수를 확인합니다. 카메라나 운영 DB에 접속하지 않는 함수 검사입니다. 기존 서비스 시험은 historical evidence로 별도 보존합니다.
+tests는 합성 배열로 정규화·프레임 선택·특징 변환·kNN·평가 함수를 확인하고, 작업 접수·이벤트 발행·워커·통계 원장·업로드 규칙과 명령 도움말을 정리하기 전 결과와 비교합니다. 카메라나 운영 DB에는 접속하지 않습니다. 같은 검사를 [GitHub Actions](../.github/workflows/tests.yml)에서 실행하고, 이때 Kafka·MongoDB·Spark를 켠 시험도 함께 실행합니다. 이전 서비스 시험의 기록은 evidence에 따로 보존합니다.
+
+verify_package.py는 원본 목록(source-inventory.json)과 다른 파일이 [변경 목록](../evidence/source-changes.json)에 적혀 있는지도 확인합니다. 원본 목록에 있는 파일을 고치면 변경 목록에 이유를 더합니다.

@@ -19,6 +19,8 @@ Android 결과의 source_files는 ZIP 내부 3개 파일의 SHA-256입니다. �
 | [model-development.json](model-development.json) | 11월 5일 8개 클래스 kNN 두 기준선, 분할·혼동 행렬·원본 해시 |
 | [pipeline-regression.json](pipeline-regression.json) | 11월 9일 영상 작업·Spark·단어 회귀·중단 복구 결과 요약 |
 | [source-inventory.json](source-inventory.json) | 수록 소스의 원본 위치·SHA-256, 로컬 두 폴더 대조 |
+| [source-changes.json](source-changes.json) | 원본 목록을 만든 뒤 바뀐 파일과 이유, 옮긴 곳 |
+| [refactoring-20261227/results.json](refactoring-20261227/results.json) | 리팩토링 전후의 결과를 비교한 범위와 결과 |
 | [integration-baseline.json](integration-baseline.json) | GitHub 기준 커밋·PR #1·#2·서버 보고 출처 |
 | [package-validation.json](package-validation.json) | 11월 26일 통합본 구문·링크·소스 해시·합성 함수 검사 |
 

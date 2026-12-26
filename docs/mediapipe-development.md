@@ -19,18 +19,18 @@ flowchart LR
 
 ## 단계별 코드와 보존 정보
 
-| 단계 | 코드 | 주요 처리 |
+| 단계 | 명령과 처리 코드 | 주요 처리 |
 |---|---|---|
-| 녹화 | record_webcam_clip.py | 실제 수집 시각으로 FPS 계산, 프레임 크기 검사, 임시 MP4 저장 |
-| 원시 검출 확인 | review_raw_hands.py | 손 검출·프레임·분류 라벨을 원시 상태로 확인 |
-| 손 배정 | track_hands_pilot.py, track_hands_v2_experiment.py | 검출 라벨과 이전 손목 위치를 이용한 슬롯 연결 |
-| 좌표 조립 | build_mediapipe177_pilot.py | 손 42점+Pose 17점의 XYZ, 프레임·마스크·검출 ID 검사 |
-| 정규화 | normalize_mediapipe177_pilot.py | 어깨 중심·거리로 XY 정규화, 가역 복원 오차 검사 |
-| 시간 길이 통일 | resample_xy30_pilot.py | 연속된 라벨 구간에서 30개 프레임 인덱스 선택 |
-| 배치 처리 | run_mediapipe_batch.py | 단계별 산출물·완료 기록·해시를 연결해 재사용 |
-| 학습 데이터 구성 | prepare_mediapipe_baseline.py | 124개 시퀀스·기존 분할·라벨·품질·배열 대조 |
+| 녹화 | record_webcam_clip.py · [clips.py](../experiments/ksl/recording/clips.py) | 실제 수집 시각으로 FPS 계산, 프레임 크기 검사, 임시 MP4 저장 |
+| 원시 검출 확인 | review_raw_hands.py · [raw_hands.py](../experiments/ksl/vision/raw_hands.py) | 손 검출·프레임·분류 라벨을 원시 상태로 확인 |
+| 손 배정 | track_hands_pilot.py, track_hands_v2_experiment.py · [assignment.py](../experiments/ksl/hands/assignment.py) | 검출 라벨과 이전 손목 위치를 이용한 슬롯 연결 |
+| 좌표 조립 | build_mediapipe177_pilot.py · [assigned_coordinates.py](../experiments/ksl/datasets/assigned_coordinates.py) | 손 42점+Pose 17점의 XYZ, 프레임·마스크·검출 ID 검사 |
+| 정규화 | normalize_mediapipe177_pilot.py · [normalize.py](../experiments/ksl/features/normalize.py) | 어깨 중심·거리로 XY 정규화, 가역 복원 오차 검사 |
+| 시간 길이 통일 | resample_xy30_pilot.py · [resample.py](../experiments/ksl/features/resample.py) | 연속된 라벨 구간에서 30개 프레임 인덱스 선택 |
+| 배치 처리 | run_mediapipe_batch.py · [mediapipe_batch.py](../experiments/ksl/datasets/mediapipe_batch.py) | 단계별 산출물·완료 기록·해시를 연결해 재사용 |
+| 학습 데이터 구성 | prepare_mediapipe_baseline.py · [mediapipe_baseline.py](../experiments/ksl/datasets/mediapipe_baseline.py) | 124개 시퀀스·기존 분할·라벨·품질·배열 대조 |
 
-모든 파일은 [실습 코드](../experiments/03_실습코드/)에 있습니다.
+명령은 [실습 코드](../experiments/03_실습코드/)에, 처리 코드는 [ksl 패키지](../experiments/ksl/)에 있습니다.
 
 ## 손 배정과 결측 처리
 
